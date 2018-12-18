@@ -20,4 +20,4 @@ It worked, but chaining program launches is hacky, and I wanted to do this with 
 ubuntu1804.exe run "cd `wslpath '%W'` && /bin/bash"
 ``` 
 
-![](https://github.com/CJShearer/Open-Ubuntu-Shell-Here/blob/assets/attempt3.png)
+![](https://github.com/CJShearer/Open-Ubuntu-Shell-Here/blob/assets/attempt4.png)
